@@ -1,0 +1,26 @@
+{
+  "name": "FT Attendance System - Security Panel",
+  "short_name": "FT Security",
+  "description": "Security Panel for Food Trip Attendance System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EACEB7",
+  "theme_color": "#EACEB7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/8cF15jH1/192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.postimg.cc/bw0qsXQ2/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "en"
+}
